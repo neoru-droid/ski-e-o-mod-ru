@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/ski-e-o/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/4f0cee8e-4c79-4c4c-826f-5caef2db29e9)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/ski-e-o/)
 
 # Ski-E-O! Ski Resort Tycoon - Mod Menu & Cheat Engine Table (.CT)
 
 In-game mod menu, .CT table, and $5,000,000 starter save: balance freeze, resort reputation, free 3x snow cannons, fast camera, and 4x sim speed.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/ski-e-o/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/ski-e-o-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/4f0cee8e-4c79-4c4c-826f-5caef2db29e9)
 
 Interface: RU (EN update planned)
 
@@ -15,16 +19,15 @@ Interface: RU (EN update planned)
 
 ## Install
 
-1. Download the latest archive from Releases or Boosty and extract the full folder.
+1. Download the latest archive from the Showcase page (or the GitHub Releases mirror) and extract the full folder.
 2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [1/67](https://www.virustotal.com/gui/file/569f771330041977c46eaeeabf09dd5cf4a12c23c8c79fb6f10f65f9ffcd84fc) (`SkiEO-Trainer-RU-v1.0.zip`)
 
 ## Links
 
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/ski-e-o/)
+- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/ski-e-o/)
 - [Boosty (downloads & optional support)](https://boosty.to/cd_tixo/posts/4f0cee8e-4c79-4c4c-826f-5caef2db29e9)
-- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
@@ -34,14 +37,17 @@ VirusTotal: [1/67](https://www.virustotal.com/gui/file/569f771330041977c46eaeeab
 
 # Ski-E-O! Ski Resort Tycoon - Мод-меню, сохранение и таблица .CT
 
-**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/ski-e-o/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/4f0cee8e-4c79-4c4c-826f-5caef2db29e9)**
-
 Старт с бюджетом `5 000 000 $`, заморозка счёта, репутация курорта, бесплатные снегопушки `x3` и быстрая камера + таблица `.CT` (`v1.0`, сборка `CL7848`, Windows и Steam Deck).
 
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/ski-e-o/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/ski-e-o-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/4f0cee8e-4c79-4c4c-826f-5caef2db29e9) · [Telegram @neoru_droid](https://t.me/neoru_droid)
+
 ## Скачать
-- **[Скачать мод-меню v1.0 (ZIP)](https://github.com/neoru-droid/ski-e-o-mod-ru/releases/download/v1.0.0/SkiEO-Trainer-RU-v1.0.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/ski-e-o-mod-ru/releases)
-- **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/4f0cee8e-4c79-4c4c-826f-5caef2db29e9)**
-- **Обновления и поддержка:** все сборки открыты; следить за фиксами под патчи Steam и поддержать проект можно на [Boosty](https://boosty.to/cd_tixo)
+
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/ski-e-o/)**
+- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/ski-e-o-mod-ru/releases/latest)
+- Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/4f0cee8e-4c79-4c4c-826f-5caef2db29e9) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Ski-E-O! Ski Resort Tycoon - Мод-меню](docs/screenshots/cover_wide.png)
 
