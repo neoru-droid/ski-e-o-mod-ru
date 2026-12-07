@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/ski-e-o/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/4f0cee8e-4c79-4c4c-826f-5caef2db29e9)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/ski-e-o/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/4f0cee8e-4c79-4c4c-826f-5caef2db29e9)
 
 # Ski-E-O! Ski Resort Tycoon - Mod Menu & Cheat Engine Table (.CT)
 
@@ -23,14 +23,14 @@ VirusTotal: [1/67](https://www.virustotal.com/gui/file/569f771330041977c46eaeeab
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/ski-e-o/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/4f0cee8e-4c79-4c4c-826f-5caef2db29e9)
+- [Boosty (downloads & optional support)](https://boosty.to/cd_tixo/posts/4f0cee8e-4c79-4c4c-826f-5caef2db29e9)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Ski-E-O! Ski Resort Tycoon - Мод-меню, сохранение и таблица .CT
 
@@ -41,7 +41,7 @@ VirusTotal: [1/67](https://www.virustotal.com/gui/file/569f771330041977c46eaeeab
 ## Скачать
 - **[Скачать мод-меню v1.0 (ZIP)](https://github.com/neoru-droid/ski-e-o-mod-ru/releases/download/v1.0.0/SkiEO-Trainer-RU-v1.0.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/ski-e-o-mod-ru/releases)
 - **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/4f0cee8e-4c79-4c4c-826f-5caef2db29e9)**
-- **Ранний доступ и заказ своей игры:** инди-новинки на 14 дней раньше от `120 ₽` (вместо `150 ₽`), тяжёлые флагманы на 30 дней раньше и своя игра в план - `290 ₽` на [Boosty](https://boosty.to/cd_tixo)
+- **Обновления и поддержка:** все сборки открыты; следить за фиксами под патчи Steam и поддержать проект можно на [Boosty](https://boosty.to/cd_tixo)
 
 ![Ski-E-O! Ski Resort Tycoon - Мод-меню](docs/screenshots/cover_wide.png)
 
