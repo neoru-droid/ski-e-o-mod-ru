@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/ski-e-o/)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.com/games/ski-e-o/)
 
 # Ski-E-O! Ski Resort Tycoon - Mod Menu & Cheat Engine Table (.CT)
 
 In-game mod menu, .CT table, and $5,000,000 starter save: balance freeze, resort reputation, free 3x snow cannons, fast camera, and 4x sim speed.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/ski-e-o/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/games/ski-e-o/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/ski-e-o-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/4f0cee8e-4c79-4c4c-826f-5caef2db29e9)
 
@@ -26,9 +26,9 @@ VirusTotal: [1/67](https://www.virustotal.com/gui/file/569f771330041977c46eaeeab
 
 ## Links
 
-- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/ski-e-o/)
+- [Showcase (demo & screenshots)](https://neoru-droid.com/games/ski-e-o/)
 - [Boosty (downloads & optional support)](https://boosty.to/cd_tixo/posts/4f0cee8e-4c79-4c4c-826f-5caef2db29e9)
-- [All games catalog](https://neoru-droid.github.io/en/)
+- [All games catalog](https://neoru-droid.com/en/)
 <!-- NEORU_EN_END -->
 
 ---
@@ -39,13 +39,13 @@ VirusTotal: [1/67](https://www.virustotal.com/gui/file/569f771330041977c46eaeeab
 
 Старт с бюджетом `5 000 000 $`, заморозка счёта, репутация курорта, бесплатные снегопушки `x3` и быстрая камера + таблица `.CT` (`v1.0`, сборка `CL7848`, Windows и Steam Deck).
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/ski-e-o/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/ski-e-o/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/ski-e-o-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/4f0cee8e-4c79-4c4c-826f-5caef2db29e9) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Скачать
 
-- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/ski-e-o/)**
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.com/games/ski-e-o/)**
 - Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/ski-e-o-mod-ru/releases/latest)
 - Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/4f0cee8e-4c79-4c4c-826f-5caef2db29e9) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -71,4 +71,4 @@ VirusTotal: [1/67](https://www.virustotal.com/gui/file/569f771330041977c46eaeeab
 
 Нашли баг после патча - пишите в [Issues](https://github.com/neoru-droid/ski-e-o-mod-ru/issues).
 
-[Сайт каталога](https://neoru-droid.github.io/) · [Каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram](https://t.me/neoru_droid) · [GitHub](https://github.com/neoru-droid) · [MIT](LICENSE) · Автор: `neoru-droid`
+[Сайт каталога](https://neoru-droid.com/) · [Каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram](https://t.me/neoru_droid) · [GitHub](https://github.com/neoru-droid) · [MIT](LICENSE) · Автор: `neoru-droid`
